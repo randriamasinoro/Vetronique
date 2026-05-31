@@ -1,0 +1,23 @@
+# Artefacts de build Code::Blocks
+obj/
+bin/
+*.o
+*.a
+*.layout
+*.depend
+
+# Fichiers temporaires / OS
+*~
+Thumbs.db
+.DS_Store
+
+# Notes de travail (non versionnees)
+NOUVEAU_PROGRAMME.md
+ANCIEN_PROGRAMME.md
+MODIFICATIONS.patch
+
+# Documents (rapport, sujet)
+*.pdf
+
+# Contenu portfolio (non versionne)
+portfolio-can-vetronique.mdx

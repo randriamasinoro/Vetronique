@@ -1,0 +1,45 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+BS_:
+
+BU_: EXXOTEST__XXX EXXOTEST__CP EXXOTEST__EG EXXOTEST__RETRO EXXOTEST__LEVE_VITRE EXXOTEST__DEGIVRAGE EXXOTEST__RM EXXOTEST_V
+
+
+BO_ 277 Retroviseur: 4 EXXOTEST__RETRO
+ SG_ Retroviseur : 7|8@0+ (1.0000000,0.000000) [0.000000|1.000000] "" EXXOTEST__XXX
+
+BO_ 1426 Essuieglace: 3 EXXOTEST__EG
+ SG_ EssuieGlace : 23|4@0+ (1.0000000,0.000000) [0.000000|1.000000] "" EXXOTEST__XXX
+
+BO_ 332 Leve_vitre: 5 EXXOTEST__LEVE_VITRE
+ SG_ Leve_vitre : 11|4@0+ (1.0000000,0.000000) [0.000000|1.000000] "" EXXOTEST__XXX
+
+BO_ 301 Degivrage: 8 EXXOTEST__DEGIVRAGE
+ SG_ MonSignal_1 : 55|4@0+ (1.0000000,0.000000) [0.000000|1.000000] "" EXXOTEST__XXX
+
+VAL_ 277 Retroviseur 1 "REPOS" 68 "Retro_Gauche_vers_Gauche" 132 "Retro_Gauche_vers_Droite" 36 "Retro_Gauche_vers_Haut" 20 "Retro_Gauche_vers_Bas" 66 "Retro_Droite_vers_Gauche" 130 "Retro_Droite_vers_Droite" 34 "Retro_Droite_vers_Haut" 18 "Retro_Droite_vers_bas" 8 "Rabattements" ;
+VAL_ 1426 EssuieGlace 0 "ESSUYAGE_OFF" 1 "ESSUYAGE_INTER" 2 "ESSUYAGE_LENT" 4 "ESSUYAGE_RAPIDE" ;
+VAL_ 332 Leve_vitre 1 "Bas" 8 "Haut" ;
+VAL_ 301 MonSignal_1 9 "DEGIVRAGE_OFF" 13 "DEGIVRAGE_ON" ;
